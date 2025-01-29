@@ -11,6 +11,7 @@ SiloNeT is a **versatile simulation tool** for testing offline localization stra
 - Simulating **vehicle-to-vehicle (V2V) and vehicle-to-infrastructure (V2I) communication** in smart cities.
 - Testing **offline localization methods** for autonomous cars, delivery drones, and robotic taxis.
 - Evaluating different **positioning algorithms** in environments where GPS signals are obstructed (e.g., tunnels, urban areas).
+![figures_overlapped_a1-min](https://github.com/user-attachments/assets/b3490ba8-1ea8-481a-ae41-9b3a1925db51)
 
 ---
 
@@ -61,6 +62,8 @@ SiloNeT is a **versatile simulation tool** for testing offline localization stra
 - Testing **offline localization** for **peacekeeping operations, humanitarian relief efforts, and environmental monitoring**.
 - Developing **non-intrusive tracking solutions** to assist **wildlife conservation, illegal deforestation detection, and maritime rescue missions**.
 - Improving **communication infrastructure in remote regions** by simulating offline localization networks.
+
+![figures_overlapped_d1-min](https://github.com/user-attachments/assets/0ea9c042-f158-4976-87bd-ff7ae8312725)
 
 ---
 
