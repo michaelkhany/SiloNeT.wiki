@@ -24,19 +24,19 @@ Belief propagation is a probabilistic inference technique used in graphical mode
 - The estimated position for each unknown node corresponds to the **grid cell with the highest belief value**, indicating the most likely location.
 
 ## Mathematical Formulation
-Given a known node \( x_i \) at position \( p_i \), and an unknown node \( x_j \) at position \( p_j \), with a measured distance \( d_{ij} \), the belief at any grid point \( p \) is updated using:
-\[
+Given a known node $\( x_i \)$ at position $\( p_i \)$, and an unknown node $\( x_j \)$ at position $\( p_j \)$, with a measured distance $\( d_{ij} \)$, the belief at any grid point $\( p \)$ is updated using:
+$$\[
 B(p) = B(p) \cdot \mathcal{N}(||p - p_i||; d_{ij}, \sigma^2)
-\]
+\]$$
 where:
-- \( B(p) \) is the belief at grid point \( p \),
-- \( ||p - p_i|| \) is the Euclidean distance between \( p \) and the known node,
-- \( \mathcal{N}(x; \mu, \sigma^2) \) is the normal distribution centered at \( d_{ij} \) with variance \( \sigma^2 \) (measurement noise).
+- $\( B(p) \)$ is the belief at grid point $\( p \)$,
+- $\( ||p - p_i|| \)$ is the Euclidean distance between $\( p \)$ and the known node,
+- $\( \mathcal{N}(x; \mu, \sigma^2) \)$ is the normal distribution centered at $\( d_{ij} \)$ with variance $\( \sigma^2 \)$ (measurement noise).
 
 The belief is normalized at each step:
-\[
+$$\[
 B(p) \leftarrow \frac{B(p)}{\max(B(p))}
-\]
+\]$$
 to maintain probability consistency.
 
 ## Pseudocode Representation
